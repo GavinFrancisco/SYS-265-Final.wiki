@@ -15,3 +15,7 @@
 | DFS1| | |
 | DFS2| | |
 | Util| | |
+
+# Requirements and Tests
+
+## Order of Configuration and Assignments
