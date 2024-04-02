@@ -6,6 +6,32 @@ Dylan
 Gavin
 - Working on Plant Text document for network. Created hostname, kapital sudo user, and set ips for dhcp01 & dhcp02 
 
+```
+@startuml
+
+title DDOS Kapital's network map
+
+nwdiag {
+  TheWeb [shape = cloud];
+  TheWeb -- fw01  
+  network Lan-Connections{
+    group stations{
+      color = "orange"
+      fw01 [shape = square, address=172.16.1.2]
+      wks01 [shape = square, address= .101,description = "172.16.1.101\nwks01-kapital\nWindows 10"]
+      wks02 [shape = square, address= .102,description = "172.16.1.102\nwks02-kapital\nWindows 10"] 
+      mgmt01 [shape = square, address = .14,description = "172.16.1.14\nmgmt01-kapital\nWindows Server 2019"]
+      dc01 [shape = square, address = .12,description = "172.16.1.12\dc01-kapital\nWindows Server 2019"]
+      dc02 [shape = square, address = .13,description = "172.16.1.13\dc02-kapital\nWindows Server 2019"]
+      dhcp01 [shape = square, address = .10,description = "172.16.1.10\dhcp01-kapital\nCentOS 7"]
+      dhcp02 [shape = square, address = .11,description = "172.16.1.11\dhcp02-kapital\nCentOS 7"]
+    }
+  }
+}
+
+@enduml
+```
+
 Tim
 - Created hostnames, local admins, and configured the temporary IPs for MGMT, WKS01, WKS02, and DC02
 
