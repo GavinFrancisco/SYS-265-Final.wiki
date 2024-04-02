@@ -26,3 +26,6 @@ Password: Kapital.
 
 ## DC1
 Password: Kapital.
+
+## WKS02
+Password: Kapital
