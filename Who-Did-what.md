@@ -1,7 +1,7 @@
 # 4/2/2024
 
 Dylan
-- Set up firewall LAN IP, created hostname and configured IP for DC01, set passwords for Administrator on DC01 and MGMT
+- Set up firewall LAN IP, created hostname and configured IP for DC01, set passwords for Administrator on DC01 and MGMT, Created Domain Forest on DC01 - "Kapital.local"
 
 Gavin
 - Working on Plant Text document for network. Created hostname, kapital sudo user, and set ips for dhcp01 & dhcp02 
