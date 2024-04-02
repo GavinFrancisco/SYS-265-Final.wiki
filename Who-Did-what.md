@@ -1,7 +1,7 @@
 # 4/2/2024
 
 Dylan
-- Created hostname for DC01
+- Created hostname and configured IP for DC01
 
 Gavin
 - Working on Plant Text document for network
