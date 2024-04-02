@@ -24,5 +24,5 @@
 ## MGMT01
 Password: Kapital.
 
-##DC1
+## DC1
 Password: Kapital.
