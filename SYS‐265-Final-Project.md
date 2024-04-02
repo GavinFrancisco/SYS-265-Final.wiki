@@ -24,7 +24,7 @@
 ## MGMT01
 Password: Kapital.
 
-(local admin password is Kapital)
+(local admin password is dJr%4EmY)
 
 ## DC1
 Password: Kapital.
