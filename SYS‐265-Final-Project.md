@@ -29,4 +29,5 @@ Password: Kapital.
 
 ## WKS02
 Password: Kapital
+
 IP is 172.16.1.102
