@@ -2,8 +2,10 @@
 
 Dylan
 -
+
 Gavin
 - Working on Plant Text document for network
+
 Tim
 - Created hostnames, local admins, and configured the temporary IPs for MGMT, WKS01, and WKS02
 
