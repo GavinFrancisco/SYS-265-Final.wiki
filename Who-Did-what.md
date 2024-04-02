@@ -4,7 +4,7 @@ Dylan
 - Created hostname and configured IP for DC01
 
 Gavin
-- Working on Plant Text document for network
+- Working on Plant Text document for network. Created hostname, kapital sudo user, and set ips for dhcp01 & dhcp02 
 
 Tim
 - Created hostnames, local admins, and configured the temporary IPs for MGMT, WKS01, WKS02, and DC02
