@@ -20,3 +20,6 @@
 - [[rvtm]]
 
 ## Order of Configuration and Assignments
+
+## MGMT01
+Password: Kapital.
