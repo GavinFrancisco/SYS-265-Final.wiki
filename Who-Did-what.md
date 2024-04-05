@@ -40,4 +40,4 @@ Tim
 # 4/5/24
 
 Gavin
-- Set up WAN connections and pfsense. 
+- Set up WAN connections and pfsense. Systems that are configured properly should have internet. 
