@@ -41,3 +41,5 @@ Tim
 
 Gavin
 - Set up WAN connections and pfsense. Systems that are configured properly should have internet. 
+- Starting getting systems on the domain, w1 w2 mgmt01 are all on the domain
+- DC1 is signed in on mgmt01
