@@ -36,3 +36,8 @@ Tim
 - Created hostnames, local admins, and configured the temporary IPs for MGMT, WKS01, WKS02, and DC02
 
 ***
+
+* 4/5/24
+
+Gavin
+- Set up WAN connections and 
