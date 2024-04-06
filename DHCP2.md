@@ -7,4 +7,4 @@
 
 # System Configurations
 - Hostname: dhcp02-kapital
-- Domain: Kapital.local
+- Domain: kapital.local
