@@ -6,5 +6,5 @@
 - Default Gateway: 172.16.1.2
 
 # System Configurations
-- Hostname: 
-- Domain: 
+- Hostname: docker01-kapital
+- Domain: kapital.local
