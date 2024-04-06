@@ -52,7 +52,8 @@ Dylan
 
 Gavin
 - Added new pages for all the vmnames that will display their settings and system configurations
-- 
+- Configured docker01
+- Did more work on PlantText
 ```
 @startuml
 
