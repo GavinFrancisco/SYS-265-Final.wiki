@@ -3,6 +3,6 @@
 - LAN: 172.16.1.2
 
 # Web Configuration
-- Hostname:
-- Domain: 
-- DNS Server: 
+- Hostname: fw01-Kapital
+- Domain: Kapital.local
+- DNS Server: 172.16.1.2
