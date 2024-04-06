@@ -7,4 +7,4 @@
 
 # System Configurations
 - Hostname: mgmt01-kapital
-- Domain: Kapital.local
+- Domain: kapital.local
