@@ -1,9 +1,9 @@
 # Network Configurations
-- DHCP Enabled: 
-- IPv4 Address:
-- Subnet Mask: 
-- DNS Server: 
-- Default Gateway: 
+- DHCP Enabled: No
+- IPv4 Address: 172.16.1.5
+- Subnet Mask: 255.255.255.0/24
+- DNS Server: 172.16.1.12
+- Default Gateway: 172.16.1.2
 
 # System Configurations
 - Hostname: 
