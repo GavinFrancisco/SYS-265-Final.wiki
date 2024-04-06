@@ -5,4 +5,4 @@
 # Web Configuration
 - Hostname: fw01-Kapital
 - Domain: Kapital.local
-- DNS Server: 172.16.1.2
+- DNS Server: 172.16.1.12
