@@ -47,7 +47,8 @@ Gavin
 # 4/6/24
 
 Dylan
-- ()
+- Configured dfs02
+- Set up DNS forward and reverse lookup zones
 
 Gavin
 - Added new pages for all the vmnames that will display their settings and system configurations
