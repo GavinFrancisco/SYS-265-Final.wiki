@@ -1,10 +1,10 @@
 # Network Configurations
-- DHCP Enabled: 
-- IPv4 Address:
-- Subnet Mask: 
-- DNS Server: 
-- Default Gateway: 
+- DHCP Enabled: False
+- IPv4 Address: 172.16.1.13
+- Subnet Mask: 255.255.255.0
+- DNS Server: 172.16.1.13
+- Default Gateway: 172.16.1.2
 
 # System Configurations
-- Hostname: 
-- Domain: 
+- Hostname: dc02-kapital
+- Domain: kapital.local
