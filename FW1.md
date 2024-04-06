@@ -1,4 +1,8 @@
 # Console Configuration
+- WAN: 10.0.17.25
+- LAN: 172.16.1.2
 
 # Web Configuration
-
+- Hostname:
+- Domain: 
+- DNS Server: 
