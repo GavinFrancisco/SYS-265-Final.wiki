@@ -55,4 +55,4 @@ Gavin
 
 Tim
 - Configured DNS servers on DC01 and 02
-- Installed remote server administration tools on management
+- Installed remote server administration tools on management and added DC boxes to managed servers
