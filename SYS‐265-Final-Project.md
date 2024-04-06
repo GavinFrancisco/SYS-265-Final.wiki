@@ -21,21 +21,3 @@
 
 ## Order of Configuration and Assignments
 
-## MGMT01
-Password: Kapital.
-
-(local admin password is dJr%4EmY)
-
-## DC1
-Password: Kapital.
-
-## WKS02
-Password: Kapital.
-
-IP is 172.16.1.102
-
-## WKS01
-Password: Kapital.
-
-## DC2
-Password: Kapital.
