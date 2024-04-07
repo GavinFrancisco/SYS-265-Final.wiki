@@ -20,5 +20,5 @@
 ### Task 1:
 
 ### Task 2: 
-Here is our AD infrastructure so far, we have our forest `kapital.local` highlighted below.
+Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
