@@ -53,7 +53,8 @@ Dylan
 Gavin
 - Added new pages for all the vmnames that will display their settings and system configurations
 - Configured docker01
-- Did more work on PlantText
+- Did more work on PlantText (code below)
+- Configured DC1,DC2,DFS1, and DFS2 firewalls to allow pings and responses from other systems on the network.  
 ```
 @startuml
 
