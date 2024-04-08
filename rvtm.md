@@ -18,7 +18,7 @@
 | 14 | Use Ansible to add a new Windows domain user. | |
 
 ### Task 1:
-
+[1:16-1:35 in the video ](https://drive.google.com/file/d/1EKXjEVGTwhA0dgRK-9xG8SpxMuoimPdF/view)
 ### Task 2: 
 Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
