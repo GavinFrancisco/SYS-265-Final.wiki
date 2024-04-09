@@ -157,11 +157,12 @@ nwdiag {
 # 4/9/24
 
 Dylan
-- 
+- ()
 
 Gavin
 - Joined Util to the domain
 - Assigned to work on DHCP and figure out how to set up a backup
 
 Tim
-- 
+- Set up redundant domain controller on dc2
+- Suffering
