@@ -157,7 +157,7 @@ nwdiag {
 # 4/9/24
 
 Dylan
-- ()
+- Configured mgmt02 (ip, internet, hostname, user, etc)
 
 Gavin
 - Joined Util to the domain
