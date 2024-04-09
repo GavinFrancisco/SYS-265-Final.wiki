@@ -163,6 +163,7 @@ Dylan
 Gavin
 - Joined Util to the domain
 - Assigned to work on DHCP and figure out how to set up a backup
+- Configured DHCP and is running. Is working but need to fix failover
 
 Tim
 - Set up redundant domain controller on dc2
