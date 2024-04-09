@@ -158,6 +158,7 @@ nwdiag {
 
 Dylan
 - Configured mgmt02 (ip, internet, hostname, user, etc)
+- Added mgmt02 to lookup zones on mgmt01
 
 Gavin
 - Joined Util to the domain
