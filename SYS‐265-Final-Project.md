@@ -21,3 +21,7 @@
 
 ## Order of Configuration and Assignments
 
+
+### Setting up a domain
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools  
+Install-ADDSForest -DomainName ~~~~
