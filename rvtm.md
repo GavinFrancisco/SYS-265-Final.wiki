@@ -19,12 +19,18 @@
 
 ### Task 1:
 (Dylan put the forest instructions here). Next, we need to promote DC02 to a domain controller. Under server manager, select manage and add roles and features. Select DC02, and install the following services:
+
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7075f86f-c11c-4909-ae99-9e35b1ea8a6d)
+
 Once the installation finishes, there will be a notification flag asking to promote DC to a domain controller. Do this, and you should have DC02 as a domain controller
+
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/00c44607-0cae-404c-86e9-906ef3e3a735)
+
 With this, you will have redundant AD and DNS. Try turning off dc1 and pinging a few things
+
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7914604b-83ce-4d27-8a2c-953ae23efd37)
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/5e1eee81-ed12-44b0-b480-342e0d851a08)
+
 ### Task 2: 
 Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
