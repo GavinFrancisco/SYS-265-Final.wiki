@@ -240,3 +240,4 @@ nwdiag {
 Tim
 - Set up deployer users on dhcp boxes and mgmt02.
 - Created sshkeys for the mgmt02 box and set up passwordless ssh and elevation
+- Started working on ansible galaxy. I installed a webmin from https://galaxy.ansible.com/ui/standalone/roles/AlbanAndrieu/webmin/install/, but I'm getting a lot of syntax errors from the yml file. May have to pick a different webmin to install
