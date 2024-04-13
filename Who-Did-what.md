@@ -167,3 +167,4 @@ Gavin
 
 Tim
 - Set up redundant domain controller on dc2
+- Working on network configs for dfs2
