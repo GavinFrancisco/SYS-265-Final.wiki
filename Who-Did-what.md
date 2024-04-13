@@ -168,3 +168,15 @@ Gavin
 Tim
 - Set up redundant domain controller on dc2
 - Working on network configs for dfs2
+
+
+# 4/13/24
+
+Dylan
+- 
+
+Gavin
+- Redundant DHCP is set up and working, tested with ether or down and still produced IPs to systems
+
+Tim
+- 
