@@ -37,3 +37,11 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 ### Task 3:
 
+- Start by doing `ipconfig /all` to ensure that we have our DHCP server running and giving IP addresses.
+- As we can see our DHCP Address is 172.16.1.11 which is DHCP2
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/4edf9f98-7623-4564-9efe-6c839c2123c0)
+
+- Now do `ipconfig /release` and `ipconfig /renew`. This will give us a new address along with changing our DHCP server to 172.16.1.10 or DHCP1
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/e352013f-163c-4409-9c1e-72f2046ffe3e)
