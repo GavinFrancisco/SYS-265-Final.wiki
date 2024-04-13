@@ -238,4 +238,5 @@ nwdiag {
 ```
 
 Tim
-- 
+- Set up deployer users on dhcp boxes and mgmt02.
+- Created sshkeys for the mgmt02 box and set up passwordless ssh
