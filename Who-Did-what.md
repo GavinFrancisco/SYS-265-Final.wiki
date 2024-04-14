@@ -71,6 +71,7 @@ Dylan
 Gavin
 - Fixed up mind map and added pictures
 - Created group policy to enforce a screensaver on mgmt01, wks01, and wks02
+- Docker has been installed
 
 Tim
 - Finally got ansible playbook to work (yes, that took 2 hours)
