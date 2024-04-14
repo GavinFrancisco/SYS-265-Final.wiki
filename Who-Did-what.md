@@ -73,4 +73,4 @@ Gavin
 - Created group policy to enforce a screensaver on mgmt01, wks01, and wks02
 
 Tim
-- 
+- Finally got ansible playbook to work (yes, that took 2 hours)
