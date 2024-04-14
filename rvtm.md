@@ -10,7 +10,7 @@
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | |
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [4](#Task-4) |
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
@@ -45,3 +45,5 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 - Now do `ipconfig /release` and `ipconfig /renew`. This will give us a new address along with changing our DHCP server to 172.16.1.10 or DHCP1
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/e352013f-163c-4409-9c1e-72f2046ffe3e)
+
+### Task 4:
