@@ -20,8 +20,9 @@
 - [[rvtm]]
 
 ## Order of Configuration and Assignments
-
+- [[Network Map]]
 
 ### Setting up a domain
-Install-WindowsFeature AD-Domain-Services -IncludeManagementTools  
-Install-ADDSForest -DomainName ~~~~
+- [[FW1]]
+- [[W1]]
+- [[W2]]
