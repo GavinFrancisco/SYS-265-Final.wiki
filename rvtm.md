@@ -55,3 +55,8 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 - Then do a `gpupdate /force` and restart the system. This will apply the background to all trusted users in the domain
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
+
+### Task 5:
+- Created linux admins group in AD.
+- Below is a test of the user we added into the group logging into our linux box and sudo -i to root.
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/7ac0ccc5-0489-4f24-977d-dc0d850e9a27)
