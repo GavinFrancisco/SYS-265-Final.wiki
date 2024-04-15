@@ -84,6 +84,7 @@ Dylan
 
 Gavin
 - Started creating mediawiki docker file. Is up and running however is not finding the database. 
+- Will look into how to access the database in order to get the proper setup into it
 
 Timothy
 - Got Webmin open for Docker01
