@@ -79,7 +79,8 @@ Tim
 # 4/15/24
 
 Dylan
-- ()
+- Created linux admins group on AD
+- Verified it works on util
 
 Gavin
 - ()
