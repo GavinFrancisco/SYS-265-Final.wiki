@@ -83,7 +83,7 @@ Dylan
 - Verified it works on util
 
 Gavin
-- ()
+- Started creating mediawiki docker file. Is up and running however is not finding the database. 
 
 Timothy
 - Got Webmin open for Docker01
