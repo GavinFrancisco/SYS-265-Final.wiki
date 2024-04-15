@@ -62,3 +62,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 - Below is a test of the user we added into the group logging into our linux box and sudo -i to root.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/7ac0ccc5-0489-4f24-977d-dc0d850e9a27)
+
+- Below is a test of a user who is **NOT** in the group attempting to sudo -i.  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
+
