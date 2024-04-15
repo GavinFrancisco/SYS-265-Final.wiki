@@ -49,7 +49,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ### Task 4:
 
 - We started creating a new GPO called Desktop background
-- Then going into desktop desktop in User Configuration, we can force a desktop background.
+- Then going into desktop desktop in User Configuration, we can force a desktop background.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/258df62d-1b1d-42d1-9402-1114ad8f5527)
 
 - Then do a `gpupdate /force` and restart the system. This will apply the background to all trusted users in the domain
@@ -57,6 +57,8 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
 
 ### Task 5:
-- Created linux admins group in AD.
+- Created linux admins group in AD.  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/f79b5b79-fd56-42e7-bad3-86fc7980ddb8)
+
 - Below is a test of the user we added into the group logging into our linux box and sudo -i to root.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/7ac0ccc5-0489-4f24-977d-dc0d850e9a27)
