@@ -100,3 +100,4 @@ Gavin
 
 Timothy
 - Attempted to install OpenSSH on Windows (attempted being the operative word)
+- Created playbook for adding a new Linux user
