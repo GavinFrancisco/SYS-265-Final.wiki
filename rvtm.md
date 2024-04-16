@@ -67,5 +67,9 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
 
 ### Task 6
+Created a GPO to allow Remote Desktop Connection between wks1 and wks2  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9f92495b-c97b-442d-a78f-5bbc14d96d7d)  
+
+Below is a test of a running `hostname` on wks1 while on wks2  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9b060965-f462-419b-bae7-7fb1bf4c8916)
 
