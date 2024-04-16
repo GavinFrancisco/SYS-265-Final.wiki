@@ -67,6 +67,23 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
 
 ### Task 6
+- On mgmt1 go to group policy manager
+- Create new GPO and name it Remote Desktop w1 w2
+- Right click new GPO, click edit, now navigate to Computer Configuration -> Administrative Templates -> Windows Components -> Remote Desktop services -> Remote Desktop Session Host -> Connections
+- Click on `Allow users to connect remotely`, it should say Edit Policy Setting in the left box, after opening on the left side select enable and then apply.
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/72de1a8d-7a50-4a1b-8f08-fff35ea60183)  
+- Afterwards right click on the GPO and select **Enable** and make sure **Link enforced** is also on.
+- Below where it says `Security Filtering` Remove user it adds, then click `Add`
+- In the box that appears, click `Object Types` and select `Computers`  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/5681d387-2420-4b51-9f00-c92677d1f2f9)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1207184b-15a8-4240-932d-95d0567c9fd5)
+- Once you have checked off Computers, type in your wks1 and wks2 in the field at the bottom and click `Check names` (You have to do them one at a time, if it gives you an error the second time make sure computers is checked off)
+- Now go to wks1 and wks2 and open up the firewall settings, advanced settings, inbound rules, scroll down until you see `Remote Desktop-user mode (TCP-IN) right click and enable.  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/46335b78-d648-4b38-9c24-047fa15f59df)
+
+
+
+
 Created a GPO to allow Remote Desktop Connection between wks1 and wks2  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9f92495b-c97b-442d-a78f-5bbc14d96d7d)  
 
