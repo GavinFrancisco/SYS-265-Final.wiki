@@ -88,3 +88,15 @@ Gavin
 
 Timothy
 - Got Webmin open for Docker01
+
+# 4/16/24
+
+Dylan
+- Created remote desktop GPO between wks1 and wks2
+- Verified in works and updated the documentation in rvtm
+
+Gavin
+-
+
+Timothy
+-
