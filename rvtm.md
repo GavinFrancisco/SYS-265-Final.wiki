@@ -86,9 +86,9 @@ Now go ahead and test that it works
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9f92495b-c97b-442d-a78f-5bbc14d96d7d)  
 
 Here a test of running `hostname` on wks1 while on wks2  
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9b060965-f462-419b-bae7-7fb1bf4c8916)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9b060965-f462-419b-bae7-7fb1bf4c8916)  
 
-Vice Versa
+Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
 
