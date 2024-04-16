@@ -98,7 +98,7 @@ Dylan
 - GPO for dfs share is set up
 
 Gavin
--
+- Worked on docker
 
 Timothy
 - Attempted to install OpenSSH on Windows (attempted being the operative word)
