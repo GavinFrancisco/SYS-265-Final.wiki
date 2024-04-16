@@ -9,7 +9,7 @@
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [5](#Task-5) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6](#Task-6) |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [4](#Task-4) |
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | |
 | 11 | Use Ansible to install an apt-package | |
@@ -65,4 +65,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 - Below is a test of a user who is **NOT** in the group attempting to sudo -i.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
+
+### Task 6
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9b060965-f462-419b-bae7-7fb1bf4c8916)
 
