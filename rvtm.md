@@ -88,3 +88,7 @@ Now go ahead and test that it works
 Here a test of running `hostname` on wks1 while on wks2  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/9b060965-f462-419b-bae7-7fb1bf4c8916)
 
+Vice Versa
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
+
+
