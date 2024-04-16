@@ -94,6 +94,8 @@ Timothy
 Dylan
 - Created remote desktop GPO between wks1 and wks2
 - Verified in works and updated the documentation in rvtm
+- Created a dfs share folder to allow files to move whenever someone logs into wks
+- GPO for dfs share is set up
 
 Gavin
 -
