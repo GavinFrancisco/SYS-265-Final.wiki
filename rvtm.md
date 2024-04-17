@@ -91,4 +91,10 @@ Here a test of running `hostname` on wks1 while on wks2
 Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/e628a466-ce7b-4748-a20d-8bd748c22f05)
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1d649e38-0934-4226-82f6-b729b3847828)
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
+
 
