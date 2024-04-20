@@ -14,7 +14,7 @@
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [6.3](#Task-63) |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-8)|
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-81)|
 | 14 | Use Ansible to add a new Windows domain user. | |
 
 ### Task 1
@@ -106,7 +106,7 @@ Finally, we run `ansible-playbook -i inventory.txt roles/webmin.yml`
 
 (failed messages are normal, result of the fact I've already run this and was rerunning it for the screenshot)
 
-### Task 8
+### Task 8.1
 Now that our controller is set up, we can make a playbook for adding new local users. The below YAML file creates a new user called marx-loc on all our webmin grouped boxes. 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
 
