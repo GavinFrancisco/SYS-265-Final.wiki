@@ -108,7 +108,8 @@ Timothy
 # 4/20/24
 
 Dylan
-- ()
+- Updated documentation on DFS share
+- DFS is set up and working
 
 Gavin
 - ()
