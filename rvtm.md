@@ -91,6 +91,7 @@ Here a test of running `hostname` on wks1 while on wks2
 Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
+## Task 10
 ### Install DFS Share
 1. Install the DFS management tools feature on MGMT01
 2. Add DFS01 and 02 as servers in the server manager DFS Namespace and DFS Replication for file and storage services on MGMT01
