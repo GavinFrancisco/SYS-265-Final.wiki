@@ -112,7 +112,7 @@ Dylan
 - DFS is set up and working
 
 Gavin
-- ()
+- Still trying to get docker to work
 
 Timothy
 - Ran playbook to install new users on webmin grouped boxes from mgmt02
