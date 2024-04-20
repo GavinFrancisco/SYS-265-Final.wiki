@@ -123,8 +123,13 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 3. Add DFS Namespace and DFS Replication for file and storage services on mgmt1 
 4. Open computer management on mgmt1, then open `Shared Folders` -> `Shares` -> create new shared folder named **dfs** and set the path to C:\dfs1 and allow Admins full access & others read only access  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/e628a466-ce7b-4748-a20d-8bd748c22f05)
-
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
+
+Create a new GPO,
+- Edit -> Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles -> `Set Roaming Path for all users logging onto this computer` -> Edit Policy -> Enable it and set the destination to C:\DFSRoots\dfsshare\your_shared_file
+- Add WKS1 and WKS2 as the filtering
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/38fea704-6820-4035-8908-1e47b005c428)
+
 
 Now whenever you log into workstations you can access the share folder.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1d649e38-0934-4226-82f6-b729b3847828)
