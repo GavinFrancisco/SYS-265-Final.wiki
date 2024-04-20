@@ -9,9 +9,9 @@
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [5](#Task-5) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6.1](#Task-6.1) |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [6.2](#Task-6.2) |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [6.3](#Task-6.3) |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6.1](#Task-61) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [6.2](#Task-62) |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [6.3](#Task-63) |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-8)|
