@@ -104,3 +104,14 @@ Gavin
 Timothy
 - Attempted to install OpenSSH on Windows (attempted being the operative word)
 - Created playbook for adding a new Linux user
+
+# 4/20/24
+
+Dylan
+- ()
+
+Gavin
+- ()
+
+Timothy
+- Ran playbook to install new users on webmin grouped boxes from mgmt02
