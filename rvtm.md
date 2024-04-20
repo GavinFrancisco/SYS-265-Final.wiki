@@ -121,11 +121,12 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 1. Install the DFS management tools feature on mgmt1
 2. Add DFS1 and DFS2 as servers in the server manager and add DFS Replication server role to both DFS1 and DFS2.
 3. Add DFS Namespace and DFS Replication for file and storage services on mgmt1 
-4. Open computer management on mgmt1, then open `Shared Folders` -> `Shares` -> create new shared folder named **dfs** and set the path to C:\dfs1 and allow Admins full access & others read only access
+4. Open computer management on mgmt1, then open `Shared Folders` -> `Shares` -> create new shared folder named **dfs** and set the path to C:\dfs1 and allow Admins full access & others read only access  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/e628a466-ce7b-4748-a20d-8bd748c22f05)
 
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1d649e38-0934-4226-82f6-b729b3847828)
-
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
+
+Now whenever you log into workstations you can access the share folder.
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1d649e38-0934-4226-82f6-b729b3847828)
 
 
