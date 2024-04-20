@@ -74,7 +74,8 @@ Gavin
 - Docker has been installed
 
 Tim
-- Finally got ansible playbook to work (yes, that took 2 hours)
+- Finally got ansible playbook to work, switched to Avery Luther's webmin role (yes, that took 2 hours)
+- https://github.com/Avery-Luther/Rocky_ansible_webmin_role
 
 # 4/15/24
 
