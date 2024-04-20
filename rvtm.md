@@ -136,6 +136,5 @@ Add WKS1 and WKS2 as the filtering
 
 
 Now whenever you log into workstations you can access the share folder.
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/1d649e38-0934-4226-82f6-b729b3847828)
-
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/edd950c2-3609-459e-8fd9-390bc486e558)
 
