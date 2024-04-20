@@ -105,4 +105,6 @@ Add DFS Replication server role to both DFS1 and DFS2. Open the DFS Management C
 
 
 ### Task 7
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/83200ac7-faac-4a8b-9989-e96b6e3ef1df)
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
