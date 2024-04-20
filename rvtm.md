@@ -127,9 +127,11 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 
 Create a new GPO,
 - Edit -> Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles -> `Set Roaming Path for all users logging onto this computer` -> Edit Policy -> Enable it and set the destination to C:\DFSRoots\dfsshare\your_shared_file
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/6e687c86-596c-4df9-a198-52874d5f4e3e) ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/c7c6ab27-f1eb-4473-8b4e-50152cfd13f5)
 
-- Add WKS1 and WKS2 as the filtering
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/6e687c86-596c-4df9-a198-52874d5f4e3e) 
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/c7c6ab27-f1eb-4473-8b4e-50152cfd13f5)  
+
+Add WKS1 and WKS2 as the filtering
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/38fea704-6820-4035-8908-1e47b005c428)
 
 
