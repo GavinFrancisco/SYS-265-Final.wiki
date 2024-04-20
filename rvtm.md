@@ -91,6 +91,19 @@ Here a test of running `hostname` on wks1 while on wks2
 Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
+### Task 7
+Now that our controller is set up, we can make a playbook for adding new local users. The below YAML file creates a new user called marx-loc on all our webmin grouped boxes. 
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
+
+With the file ready, it's a simple matter of running the playbook, and new users will be installed on the listed machines
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/83200ac7-faac-4a8b-9989-e96b6e3ef1df)
+
+Screenshot from docker01 showing the new user in the /etc/passwd file
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
+
 ## Task 10
 ### Install DFS Share
 1. Install the DFS management tools feature on MGMT01
@@ -104,7 +117,3 @@ Add DFS Replication server role to both DFS1 and DFS2. Open the DFS Management C
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
 
 
-### Task 7
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/83200ac7-faac-4a8b-9989-e96b6e3ef1df)
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
