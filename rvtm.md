@@ -9,9 +9,9 @@
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [5](#Task-5) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6](#Task-6) |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [4](#Task-4) |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [10](#Task-10) |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6.1](#Task-6.1) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [6.2](#Task-6.2) |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [6.3](#Task-6.3) |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-8)|
@@ -46,7 +46,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/e352013f-163c-4409-9c1e-72f2046ffe3e)
 
-### Task 4:
+### Task 6.2
 
 - We started creating a new GPO called Desktop background
 - Then going into desktop desktop in User Configuration, we can force a desktop background.  
@@ -66,7 +66,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 - Below is a test of a user who is **NOT** in the group attempting to sudo -i.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
 
-### Task 6
+### Task 6.1
 - On mgmt1 go to group policy manager
 - Create new GPO and name it Remote Desktop w1 w2
 - Right click new GPO, click edit, now navigate to Computer Configuration -> Administrative Templates -> Windows Components -> Remote Desktop services -> Remote Desktop Session Host -> Connections
@@ -116,7 +116,7 @@ With the file ready, it's a simple matter of running the playbook, and new users
 Screenshot from docker01 showing the new user in the /etc/passwd file
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
 
-## Task 10
+## Task 6.3
 ### Install DFS Share
 1. Install the DFS management tools feature on mgmt1
 2. Add DFS1 and DFS2 as servers in the server manager and add DFS Replication server role to both DFS1 and DFS2.
