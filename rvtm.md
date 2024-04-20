@@ -17,7 +17,7 @@
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-8)|
 | 14 | Use Ansible to add a new Windows domain user. | |
 
-### Task 1:
+### Task 1
 (Dylan put the forest instructions here). Next, we need to promote DC02 to a domain controller. Under server manager, select manage and add roles and features. Select DC02, and install the following services:
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7075f86f-c11c-4909-ae99-9e35b1ea8a6d)
@@ -31,11 +31,11 @@ With this, you will have redundant AD and DNS. Try turning off dc1 and pinging a
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7914604b-83ce-4d27-8a2c-953ae23efd37)
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/5e1eee81-ed12-44b0-b480-342e0d851a08)
 
-### Task 2: 
+### Task 2
 Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
 
-### Task 3:
+### Task 3
 
 - Start by doing `ipconfig /all` to ensure that we have our DHCP server running and giving IP addresses.
 - As we can see our DHCP Address is 172.16.1.11 which is DHCP2
@@ -56,7 +56,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
 
-### Task 5:
+### Task 5
 - Created linux admins group in AD.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/f79b5b79-fd56-42e7-bad3-86fc7980ddb8)
 
