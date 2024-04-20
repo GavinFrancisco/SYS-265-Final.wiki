@@ -4,7 +4,7 @@
 |------------|-------------|------|
 | 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.| [1](#Task-1) |
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1 | [3](#Task-3) |
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [7](#Task-7)|
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [7](#Task-7), [8](#Task-8)|
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util, using an Ansible playbook.| |
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [5](#Task-5) |
@@ -14,7 +14,7 @@
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [7](#Task-7)|
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8](#Task-8)|
 | 14 | Use Ansible to add a new Windows domain user. | |
 
 ### Task 1:
@@ -92,16 +92,28 @@ Vice Versa
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
 ### Task 7
-Now that our controller is set up, we can make a playbook for adding new local users. The below YAML file creates a new user called marx-loc on all our webmin grouped boxes. 
+Setting up the ansible is very similar to the lab. We need to make deployer accounts on all boxes with the same password, run `sudo apt install ansible sshpass python3-paramiko` on mgmt02, create the folder(s) ansible/roles from the home/deployer directory, and then create this file on all boxes:
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/140f4cf5-2db4-409c-9358-dcb80e749f2d)
 
+We next have to make an ssh key using `ssh-keygen`, and then create the file inventory.txt:
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/3a1193ac-6bc0-42c6-aae6-a8e1d09d6cbf)
+
+We also need a webmin role for this next part. For our purposes, we used avery-luther.rockywebmin. Run the command `ansible-galaxy install avery-luther.rockywebmin -p roles/`, and create the file webmin.yml under the roles folder. Aside from the first part, the rest is copied from [the author's Github](https://github.com/Avery-Luther/Rocky_ansible_webmin_role/blob/main/tasks/webmin.yml)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/8ba393f1-700e-433c-8b6d-6c0f31f8460b)
+
+Finally, we run `ansible-playbook -i inventory.txt roles/webmin.yml`
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/9612206e-72be-4627-98d2-b8fd82bf3086)
+
+(failed messages are normal, result of the fact I've already run this and was rerunning it for the screenshot)
+
+### Task 8
+Now that our controller is set up, we can make a playbook for adding new local users. The below YAML file creates a new user called marx-loc on all our webmin grouped boxes. 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
 
 With the file ready, it's a simple matter of running the playbook, and new users will be installed on the listed machines
-
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/83200ac7-faac-4a8b-9989-e96b6e3ef1df)
 
 Screenshot from docker01 showing the new user in the /etc/passwd file
-
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
 
 ## Task 10
