@@ -117,3 +117,11 @@ Gavin
 Timothy
 - Ran playbook to install new users on webmin grouped boxes from mgmt02
 - Cleaning up documentation
+
+# 4/22/24
+
+Gavin
+- Dropped mediawiki and created a dokuwiki docker instead. Website is up and running along with some customization. 
+
+Timothy
+- 
