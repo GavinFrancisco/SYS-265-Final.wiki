@@ -1,4 +1,4 @@
-<- [[SYS‐265 Final Project]](home)
+<- [SYS‐265 Final Project](home)
 
 |Requirement | Description | Test |
 |------------|-------------|------|
