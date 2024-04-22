@@ -158,5 +158,8 @@ With the file ready, it's a simple matter of running the playbook, and new users
 Screenshot from docker01 showing the new user in the /etc/passwd file
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
 
+***
 
+### Task 6.2
+Next, we're going to install a Windows domain admin. To start with, we need to 
 
