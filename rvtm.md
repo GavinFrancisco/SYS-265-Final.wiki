@@ -7,11 +7,11 @@
 | 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [7](#Task-7), [8](#Task-8)|
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util, using an Ansible playbook.| |
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
-| 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [5](#Task-5) |
+| 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [4](#Task-4) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [6.1](#Task-61) |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [6.2](#Task-62) |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [6.3](#Task-63) |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [5.1](#Task-51) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.| [5.2](#Task-52) |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [5.3](#Task-53) |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8.1](#Task-81)|
@@ -31,6 +31,10 @@ With this, you will have redundant AD and DNS. Try turning off dc1 and pinging a
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7914604b-83ce-4d27-8a2c-953ae23efd37)
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/5e1eee81-ed12-44b0-b480-342e0d851a08)
 
+
+***
+
+
 ### Task 2
 Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
@@ -47,7 +51,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/e352013f-163c-4409-9c1e-72f2046ffe3e)
 
 
-### Task 5
+### Task 4
 - Created linux admins group in AD.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/f79b5b79-fd56-42e7-bad3-86fc7980ddb8)
 
@@ -57,7 +61,7 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 - Below is a test of a user who is **NOT** in the group attempting to sudo -i.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
 
-### Task 6.1
+### Task 5.1
 - On mgmt1 go to group policy manager
 - Create new GPO and name it Remote Desktop w1 w2
 - Right click new GPO, click edit, now navigate to Computer Configuration -> Administrative Templates -> Windows Components -> Remote Desktop services -> Remote Desktop Session Host -> Connections
@@ -82,7 +86,7 @@ Here a test of running `hostname` on wks1 while on wks2
 Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
-### Task 6.2
+### Task 5.2
 
 - We started creating a new GPO called Desktop background
 - Then going into desktop desktop in User Configuration, we can force a desktop background.  
@@ -92,7 +96,7 @@ Vice Versa
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
 
-## Task 6.3
+## Task 5.3
 ### Install DFS Share
 1. Install the DFS management tools feature on mgmt1
 2. Add DFS1 and DFS2 as servers in the server manager and add DFS Replication server role to both DFS1 and DFS2.
