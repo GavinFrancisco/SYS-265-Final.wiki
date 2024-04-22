@@ -201,4 +201,4 @@ First create our 'docker-compose.yaml' and then run the command `docker-compose 
 
 Now that we passed the .yaml file checks, we can go to http://172.16.1.5:8080 which will pull up our wiki.
 
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/418f3ce5-35a2-4a79-983a-095833dfdebc)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/a2ea3626-17e7-461e-9717-5ce62fd51b0d)
