@@ -165,6 +165,14 @@ Next, we're going to install a Windows domain admin. To start with, we need to
 
 ***
 
+### Task 6.3
+Let's install some new packages with yum and apt-get. For simplicity's sake, we're going to just make a playbook for this. The file will read like this: the apt-get will run on the Debian boxes, and the Yu, will run on the Centos machines, including Util.
+
+
+Now, we simply run the playbook.
+
+***
+
 ### Task 7
 First create our 'docker-compose.yaml' and then run the command `docker-compose up -d`. This will run the .yaml file and pull any docker boxes
 
