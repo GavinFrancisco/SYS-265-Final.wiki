@@ -161,7 +161,7 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 ***
 
 ### Task 6.2
-Next, we're going to install a Windows domain admin. To start with, we need to 
+Next, we're going to install a Windows domain admin. To start with, we need to install the microsoft ad module using `ansible-galaxy collection install microsoft.ad`. 
 
 ***
 
