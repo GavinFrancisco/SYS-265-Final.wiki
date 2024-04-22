@@ -244,6 +244,7 @@ nwdiag {
 
 title DDOS Kapital's network map
 
+
 !include <office/Servers/application_server>
 !include <office/Servers/database_server>
 
@@ -253,9 +254,9 @@ nwdiag {
   network Active-Directory{
     group stations{
       color = "orange"
-      fw01 [description = "LAN IP: 172.16.1.2\nWAN IP: 10.0.17.25\nHostName: fw01.Kapital.local"]
-      mgmt01 [description = "<$database_server>\nIP: 172.16.1.14\nHostName: mgmt01-kapital\nOSWindows Server 2019"]
-      mgmt02 [description = "<$database_server>\nIP: 172.16.1.151\nHostName: mgmt02-kapital\nUbuntu Linux"]
+      fw01 [description = "LAN IP: 172.16.1.2\nWAN IP: 10.0.17.25\nHostName: fw01.Kapital.local\nServices: pfSense"]
+      mgmt01 [description = "<$database_server>\nIP: 172.16.1.14\nHostName: mgmt01-kapital\nOSWindows Server 2019\nServices: Window's server manager"]
+      mgmt02 [description = "<$database_server>\nIP: 172.16.1.151\nHostName: mgmt02-kapital\nUbuntu Linux\nServices: Ansible"]
       dc01 [description = "<$database_server>\nIP: 172.16.1.12\nHostName: dc01-kapital\nWindows Server 2019"]
       dc02 [description = "<$database_server>\nIP: 172.16.1.13\nHostName: dc02-kapital\nWindows Server 2019"]
     }
@@ -264,7 +265,7 @@ nwdiag {
     mgmt02 []
     group program{
       color = "gray"
-      util [description = "<$application_server>\nIP: 172.16.1.15\nHostName: util-kapital\nCentOS 7"]
+      util [description = "<$application_server>\nIP: 172.16.1.15\nHostName: util-kapital\nCentOS 7\nServices: Ansible"]
       docker [description = "<$application_server>\nIP: 172.16.1.5\nHostName: docker01-kapital\nCentOS 7\nServices: Docker = Dokuwiki"]
     }
   }
@@ -282,8 +283,8 @@ nwdiag {
     mgmt01 []
     group FileServer{
       color = "DarkGreen"
-      DFS1 [description = "<$database_server>\nIP: 172.16.1.16\nHostName: dfs01-kapital\nWindows Server 2019"]
-      DFS2 [description = "<$database_server>\nIP: 172.16.1.17\nHostName: dfs02-kapital\nWindows Server 2019"]
+      DFS1 [description = "<$database_server>\nIP: 172.16.1.16\nHostName: dfs01-kapital\nWindows Server 2019\nServices: Window's File sharing"]
+      DFS2 [description = "<$database_server>\nIP: 172.16.1.17\nHostName: dfs02-kapital\nWindows Server 2019\nServices: Window's File sharing"]
     }
   }
   
