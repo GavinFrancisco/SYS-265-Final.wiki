@@ -166,3 +166,10 @@ Next, we're going to install a Windows domain admin. To start with, we need to
 ***
 
 ### Task 7
+First create our 'docker-compose.yaml' and then run the command `docker-compose up -d`. This will run the .yaml file and pull any docker boxes
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/4a46ab53-8a37-46ff-a2fc-00c225a23d28)
+
+Now that we passed the .yaml file checks, we can go to http://172.16.1.5:8080 which will pull up our wiki.
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/418f3ce5-35a2-4a79-983a-095833dfdebc)
