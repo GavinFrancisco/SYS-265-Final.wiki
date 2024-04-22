@@ -4,7 +4,7 @@
 |------------|-------------|------|
 | 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1.| [1](#Task-1) |
 | 2 | DHCP1 and DHCP2 should provide DHCP services to your LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1 | [3](#Task-3) |
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [7](#Task-7), [8](#Task-8)|
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [6](#Task-6), [7](#Task-71)|
 | 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible.  It can also be used to assist in meeting other requirements.  Deploy an application that has not been covered in class to util, using an Ansible playbook.| |
 | 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems.| [2](#Task-2) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [4](#Task-4) |
@@ -14,7 +14,7 @@
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [5.3](#Task-53) |
 | 11 | Use Ansible to install an apt-package | |
 | 12 | Use Ansible to install a yum package. | |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [8.1](#Task-81)|
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [7.1](#Task-71)|
 | 14 | Use Ansible to add a new Windows domain user. | |
 
 ### Task 1
@@ -39,6 +39,9 @@ With this, you will have redundant AD and DNS. Try turning off dc1 and pinging a
 Here is our AD infrastructure so far, we have our domain `kapital.local` highlighted below.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/dc5136c5-4271-424b-a837-f7e7f030ae26)
 
+
+***
+
 ### Task 3
 
 - Start by doing `ipconfig /all` to ensure that we have our DHCP server running and giving IP addresses.
@@ -51,6 +54,8 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/e352013f-163c-4409-9c1e-72f2046ffe3e)
 
 
+***
+
 ### Task 4
 - Created linux admins group in AD.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/f79b5b79-fd56-42e7-bad3-86fc7980ddb8)
@@ -60,6 +65,8 @@ Here is our AD infrastructure so far, we have our domain `kapital.local` highlig
 
 - Below is a test of a user who is **NOT** in the group attempting to sudo -i.  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/2f0a6b98-f166-44af-afa6-2978e742f045)
+
+***
 
 ### Task 5.1
 - On mgmt1 go to group policy manager
@@ -86,6 +93,8 @@ Here a test of running `hostname` on wks1 while on wks2
 Vice Versa  
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/87b52b20-9248-43a7-9230-4263a49b2442)
 
+***
+
 ### Task 5.2
 
 - We started creating a new GPO called Desktop background
@@ -95,6 +104,8 @@ Vice Versa
 - Then do a `gpupdate /force` and restart the system. This will apply the background to all trusted users in the domain
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
+
+***
 
 ## Task 5.3
 ### Install DFS Share
@@ -118,7 +129,9 @@ Add WKS1 and WKS2 as the filtering
 Now whenever you log into workstations you can access the share folder.
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/edd950c2-3609-459e-8fd9-390bc486e558)
 
-### Task 7
+***
+
+### Task 6
 Setting up the ansible is very similar to the lab. We need to make deployer accounts on all boxes with the same password, run `sudo apt install ansible sshpass python3-paramiko` on mgmt02, create the folder(s) ansible/roles from the home/deployer directory, and then create this file on all boxes:
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/140f4cf5-2db4-409c-9358-dcb80e749f2d)
 
@@ -133,7 +146,9 @@ Finally, we run `ansible-playbook -i inventory.txt roles/webmin.yml`
 
 (failed messages are normal, result of the fact I've already run this and was rerunning it for the screenshot)
 
-### Task 8.1
+***
+
+### Task 7.1
 Now that our controller is set up, we can make a playbook for adding new local users. The below YAML file creates a new user called marx-loc on all our webmin grouped boxes. 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/84b939c0-13e4-4bac-8639-47c8665b3ca6)
 
