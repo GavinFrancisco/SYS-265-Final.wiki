@@ -239,7 +239,7 @@ nwdiag {
 ```
 
 # 4/22/24
-'''
+```
 @startuml
 
 title DDOS Kapital's network map
@@ -299,4 +299,4 @@ nwdiag {
 }
 
 @enduml
-'''
+```
