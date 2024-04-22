@@ -9,5 +9,3 @@
 - Hostname: docker01-kapital
 - Domain: kapital.local
 
-
-https://loganmarchione.com/2022/03/the-best-way-to-run-dokuwiki-in-docker/ 
