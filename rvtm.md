@@ -180,7 +180,13 @@ NOTE: This was a highly inefficient way of doing this, a much easier method is t
 ***
 
 ### Task 6.4
-Our next step will be to install a package using Yum. This will be on our centos boxes, including Util.
+Our next step will be to install a package using Yum. This will be on our centos boxes, including Util. We will make this yml file
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/aab1082c-304b-40a3-a457-a9ef6cca8017)
+
+and then run it
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/de8b11df-d16f-47d7-abbd-73b5ff1b4e9e)
+
+Just like that, we have wget on all our centos boxes, including util-kapital
 
 ***
 
