@@ -167,7 +167,7 @@ Next, we're going to install a Windows domain admin. To start with, we need to
 
 ### Task 6.3
 Let's install some new packages with yum and apt-get. For simplicity's sake, we're going to just make a playbook for this. The file will read like this: the apt-get will run on the Debian boxes, and the Yu, will run on the Centos machines, including Util.
-
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/8aa1b3c0-e4cf-4af9-a729-2505ee83b0b2)
 
 Now, we simply run the playbook.
 
