@@ -92,6 +92,28 @@ Vice Versa
 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/740830ac-d227-48ea-9e33-d5b9db7b1298)
 
+## Task 6.3
+### Install DFS Share
+1. Install the DFS management tools feature on mgmt1
+2. Add DFS1 and DFS2 as servers in the server manager and add DFS Replication server role to both DFS1 and DFS2.
+3. Add DFS Namespace and DFS Replication for file and storage services on mgmt1 
+4. Open computer management on mgmt1, then open `Shared Folders` -> `Shares` -> create new shared folder named **dfs** and set the path to C:\dfs1 and allow Admins full access & others read only access  
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/e628a466-ce7b-4748-a20d-8bd748c22f05)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
+
+Create a new GPO,
+- Edit -> Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles -> `Set Roaming Path for all users logging onto this computer` -> Edit Policy -> Enable it and set the destination to C:\DFSRoots\dfsshare\your_shared_file
+
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/6e687c86-596c-4df9-a198-52874d5f4e3e) 
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/c7c6ab27-f1eb-4473-8b4e-50152cfd13f5)  
+
+Add WKS1 and WKS2 as the filtering
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/38fea704-6820-4035-8908-1e47b005c428)
+
+
+Now whenever you log into workstations you can access the share folder.
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/edd950c2-3609-459e-8fd9-390bc486e558)
+
 ### Task 7
 Setting up the ansible is very similar to the lab. We need to make deployer accounts on all boxes with the same password, run `sudo apt install ansible sshpass python3-paramiko` on mgmt02, create the folder(s) ansible/roles from the home/deployer directory, and then create this file on all boxes:
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/140f4cf5-2db4-409c-9358-dcb80e749f2d)
@@ -117,25 +139,5 @@ With the file ready, it's a simple matter of running the playbook, and new users
 Screenshot from docker01 showing the new user in the /etc/passwd file
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/113852568/c1c1908b-87e5-4322-872f-7913b862dac7)
 
-## Task 6.3
-### Install DFS Share
-1. Install the DFS management tools feature on mgmt1
-2. Add DFS1 and DFS2 as servers in the server manager and add DFS Replication server role to both DFS1 and DFS2.
-3. Add DFS Namespace and DFS Replication for file and storage services on mgmt1 
-4. Open computer management on mgmt1, then open `Shared Folders` -> `Shares` -> create new shared folder named **dfs** and set the path to C:\dfs1 and allow Admins full access & others read only access  
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/e628a466-ce7b-4748-a20d-8bd748c22f05)
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/8a1e3aad-1aa0-4605-b39e-62c3121e42e4)
 
-Create a new GPO,
-- Edit -> Computer Configuration -> Policies -> Administrative Templates -> System -> User Profiles -> `Set Roaming Path for all users logging onto this computer` -> Edit Policy -> Enable it and set the destination to C:\DFSRoots\dfsshare\your_shared_file
-
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/6e687c86-596c-4df9-a198-52874d5f4e3e) 
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/c7c6ab27-f1eb-4473-8b4e-50152cfd13f5)  
-
-Add WKS1 and WKS2 as the filtering
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/38fea704-6820-4035-8908-1e47b005c428)
-
-
-Now whenever you log into workstations you can access the share folder.
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/112408682/edd950c2-3609-459e-8fd9-390bc486e558)
 
