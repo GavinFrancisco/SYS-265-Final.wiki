@@ -122,6 +122,7 @@ Timothy
 
 Gavin
 - Dropped mediawiki and created a dokuwiki docker instead. Website is up and running along with some customization. 
+- Fixed formatting errors in the rvtm page
 
 Timothy
 - 
