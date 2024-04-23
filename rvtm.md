@@ -163,12 +163,12 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 ### Task 6.2
 Next, we're going to install a Windows domain admin. To start with, we need to install the microsoft ad module using `ansible-galaxy collection install microsoft.ad`. After adding new lines to inventory.txt for a group called windows, and adding mgmt01-kapital to the group, we should open tcp port 22 on MGTM01, and install OpenSSH. We may need to enable windows update service from services.msc as well, turning it back off when we're done. We next will create a new playbook for this: 
 
-![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/6a3c6a35-02bd-4990-95bf-4268fa1161bb)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/7c2cb704-1dda-4eb8-ab89-980222dff2f1)
 
 When running ansible-playbook, append `-u [domain admin]@[domain] --ask-pass` to run the command as the domain admin, since deployer is not on windows.
 
-
-
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/09b646bf-5dba-45d9-a626-91c67df2015b)
+![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/ff346d07-ffe2-4341-a212-3b424821bf42)
 
 ***
 
