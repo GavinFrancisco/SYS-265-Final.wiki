@@ -161,7 +161,7 @@ Screenshot from docker01 showing the new user in the /etc/passwd file
 ***
 
 ### Task 6.2
-Next, we're going to install a Windows domain admin. To start with, we need to install the microsoft ad module using `ansible-galaxy collection install microsoft.ad`. After adding new lines to inventory.txt for a group called windows, and adding mgmt01-kapital to the group, we should open tcp port 22 with `NewNetFirewallRule -DisplayName "Ansible Port" -Direction inbound -Profile Any -Action Allow -LocalPort 22 -Protocol TCP` and `Enable-NetFirewallRule -DisplayName "Ansible Port"`. NEED TO ALSO FIGURE OUT HOW TO ADD DEPLOYER AND THE HOSTS FILE. We next will create a new playbook for this:
+Next, we're going to install a Windows domain admin. To start with, we need to install the microsoft ad module using `ansible-galaxy collection install microsoft.ad`. After adding new lines to inventory.txt for a group called windows, and adding mgmt01-kapital to the group, we should open tcp port 22 with `NewNetFirewallRule -DisplayName "Ansible Port" -Direction inbound -Profile Any -Action Allow -LocalPort 22 -Protocol TCP` and `Enable-NetFirewallRule -DisplayName "Ansible Port"`. NEED TO ALSO FIGURE OUT HOW TO ADD DEPLOYER AND THE HOSTS FILE. We next will create a new playbook for this: 
 ![image](https://github.com/GavinFrancisco/SYS-265-Final/assets/115021814/6a3c6a35-02bd-4990-95bf-4268fa1161bb)
 
 Running ansible-playbook
