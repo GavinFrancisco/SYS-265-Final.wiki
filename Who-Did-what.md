@@ -125,4 +125,9 @@ Gavin
 - Fixed formatting errors in the rvtm page
 
 Timothy
-- 
+- Completed all requirements for installation of packages remotely via ansible
+
+# 4/23/24
+
+Timothy
+- ()
