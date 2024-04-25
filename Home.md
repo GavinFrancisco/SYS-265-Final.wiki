@@ -37,3 +37,7 @@
 - [[Docker]]
 
 ## Videos
+Milestone 1:
+https://drive.google.com/file/d/1EKXjEVGTwhA0dgRK-9xG8SpxMuoimPdF/view 
+Milestone 2: https://drive.google.com/file/d/1uIJQOrw2tXoX-AI_yEgXy62cgHXGj6_B/view 
+Milestone 3: https://drive.google.com/file/d/1xBBjiFOLl7qHsy536EuC3LVV2Y3P0_1W/view 
