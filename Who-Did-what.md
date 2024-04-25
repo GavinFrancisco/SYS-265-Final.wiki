@@ -131,3 +131,8 @@ Timothy
 
 Timothy
 - Added new domain admin via ansible-playbook
+
+# 4/25/24
+
+Gavin
+- Added descriptions and did the last planttext map
