@@ -301,3 +301,67 @@ nwdiag {
 
 @enduml
 ```
+
+# 4/25/2024
+```
+@startuml
+
+title DDOS Kapital's network map
+
+
+!include <office/Servers/application_server>
+!include <office/Servers/database_server>
+
+nwdiag {
+  TheWeb [shape = cloud];
+  TheWeb -- fw01  
+  network Active-Directory{
+    group stations{
+      color = "orange"
+      fw01 [description = "<$database_server>\nLAN IP: 172.16.1.2\nWAN IP: 10.0.17.25\nHostName: fw01.Kapital.local\nServices: pfSense"]
+      mgmt01 [description = "<$database_server>\nIP: 172.16.1.14\nHostName: mgmt01-kapital\nOSWindows Server 2019\nServices: Window's server manager"]
+      mgmt02 [description = "<$database_server>\nIP: 172.16.1.151\nHostName: mgmt02-kapital\nUbuntu Linux\nServices: Ansible"]
+      dc01 [description = "<$database_server>\nIP: 172.16.1.12\nHostName: dc01-kapital\nWindows Server 2019"]
+      dc02 [description = "<$database_server>\nIP: 172.16.1.13\nHostName: dc02-kapital\nWindows Server 2019"]
+    }
+  }
+  network Programs{
+    mgmt02 []
+    group program{
+      color = "gray"
+      util [description = "<$application_server>\nIP: 172.16.1.15\nHostName: util-kapital\nCentOS 7\nServices: Ansible"]
+      docker [description = "<$application_server>\nIP: 172.16.1.5\nHostName: docker01-kapital\nCentOS 7\nServices: Docker/ Ansible"]
+    }
+  }
+  network DHCP{
+    mgmt01 []
+    mgmt02 []
+    group dhcp{
+      color = "lightblue"
+      dhcp01 [shape = square,description = "<$database_server>\nIP: 172.16.1.10\nHostName: dhcp01-kapital\nCentOS 7\nServices: DHCP / Ansible"]
+      dhcp02 [shape = square,description = "<$database_server>\nIP: 172.16.1.11\nHostName: dhcp02-kapital\nCentOS 7\nServices: DHCP / Ansible"]
+    }
+  }
+  
+  network FileServers{
+    mgmt01 []
+    group FileServer{
+      color = "DarkGreen"
+      DFS1 [description = "<$database_server>\nIP: 172.16.1.16\nHostName: dfs01-kapital\nWindows Server 2019\nServices: Window's File sharing"]
+      DFS2 [description = "<$database_server>\nIP: 172.16.1.17\nHostName: dfs02-kapital\nWindows Server 2019\nServices: Window's File sharing"]
+    }
+  }
+  
+  network Work-stations{
+    dhcp01 []
+    dhcp02 []
+    group workstations{
+      color = "lightgreen"
+      wks01 [shape = square,description = "<$application_server>\nIP: 172.16.1.103 (DHCP)\nHostName: wks01-kapital\nWindows 10"]
+      wks02 [shape = square,description = "<$application_server>\nIP: 172.16.1.100 (DHCP)\nHostName: wks02-kapital\nWindows 10"] 
+    }
+  }
+}
+
+@enduml
+```
