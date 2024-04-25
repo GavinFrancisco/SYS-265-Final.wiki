@@ -22,7 +22,7 @@
 ## Order of Configuration and Assignments
 - [[Network Map]]
 
-### Setting up a domain
+## Setting up a domain
 - [[FW1]]
 - [[W1]]
 - [[W2]]
